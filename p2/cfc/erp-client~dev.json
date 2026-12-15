@@ -45,21 +45,21 @@
                     "source": "https://github.com/cfc-to/erp-php-client/tree/chore/remove-lint",
                     "issues": "https://github.com/cfc-to/erp-php-client/issues"
                 },
-                "published-time": "2026-12-15T13:34:27+00:00"
+                "published-time": "2026-12-15T13:39:29+00:00"
             },
             {
                 "name": "cfc/erp-client",
-                "version": "dev-fix/jane-runtime-8-compat",
-                "version_normalized": "dev-fix/jane-runtime-8-compat",
+                "version": "dev-main",
+                "version_normalized": "dev-main",
                 "source": {
                     "type": "git",
                     "url": "git@github.com:cfc-to/erp-php-client.git",
-                    "reference": "ab5685a36ff6ffaa7f87e71002fcbee0bd4c7d48"
+                    "reference": "313b099e1e480e9ece6ba298d91280bef42e3be6"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/cfc-to/erp-php-client/zipball/ab5685a36ff6ffaa7f87e71002fcbee0bd4c7d48",
-                    "reference": "ab5685a36ff6ffaa7f87e71002fcbee0bd4c7d48",
+                    "url": "https://api.github.com/repos/cfc-to/erp-php-client/zipball/313b099e1e480e9ece6ba298d91280bef42e3be6",
+                    "reference": "313b099e1e480e9ece6ba298d91280bef42e3be6",
                     "shasum": ""
                 },
                 "require": {
@@ -74,56 +74,7 @@
                     "symfony/http-client": "^6.4.8",
                     "symfony/phpunit-bridge": "5.4 || ^6.4.8"
                 },
-                "time": "2026-12-14T23:17:11+00:00",
-                "type": "library",
-                "autoload": {
-                    "psr-4": {
-                        "Cfc\\Erp\\Api\\": "generated/",
-                        "Cfc\\Erp\\": "src/"
-                    }
-                },
-                "autoload-dev": {
-                    "psr-4": {
-                        "Cfc\\Erp\\Tests\\": "tests/"
-                    }
-                },
-                "license": [
-                    "MIT"
-                ],
-                "support": {
-                    "source": "https://github.com/cfc-to/erp-php-client/tree/fix/jane-runtime-8-compat",
-                    "issues": "https://github.com/cfc-to/erp-php-client/issues"
-                },
-                "published-time": "2026-12-15T13:34:27+00:00"
-            },
-            {
-                "name": "cfc/erp-client",
-                "version": "dev-main",
-                "version_normalized": "dev-main",
-                "source": {
-                    "type": "git",
-                    "url": "git@github.com:cfc-to/erp-php-client.git",
-                    "reference": "44ab8486f3a379fd38fa8c643fb39d6e43455bbc"
-                },
-                "dist": {
-                    "type": "zip",
-                    "url": "https://api.github.com/repos/cfc-to/erp-php-client/zipball/44ab8486f3a379fd38fa8c643fb39d6e43455bbc",
-                    "reference": "44ab8486f3a379fd38fa8c643fb39d6e43455bbc",
-                    "shasum": ""
-                },
-                "require": {
-                    "jane-php/open-api-runtime": "^7.11",
-                    "nyholm/psr7": "^1.8.1",
-                    "php": ">=8.4"
-                },
-                "require-dev": {
-                    "friendsofphp/php-cs-fixer": "^3.58.1",
-                    "jane-php/open-api-3": "^7.11",
-                    "rector/rector": "^1.2.2",
-                    "symfony/http-client": "^6.4.8",
-                    "symfony/phpunit-bridge": "5.4 || ^6.4.8"
-                },
-                "time": "2026-10-05T09:59:44+00:00",
+                "time": "2026-12-15T13:38:26+00:00",
                 "default-branch": true,
                 "type": "library",
                 "autoload": {
@@ -144,7 +95,7 @@
                     "source": "https://github.com/cfc-to/erp-php-client/tree/main",
                     "issues": "https://github.com/cfc-to/erp-php-client/issues"
                 },
-                "published-time": "2026-12-15T13:34:27+00:00"
+                "published-time": "2026-12-15T13:39:29+00:00"
             },
             {
                 "name": "cfc/erp-client",
@@ -193,7 +144,7 @@
                     "source": "https://github.com/cfc-to/erp-php-client/tree/renovate/configure",
                     "issues": "https://github.com/cfc-to/erp-php-client/issues"
                 },
-                "published-time": "2026-12-15T13:34:27+00:00"
+                "published-time": "2026-12-15T13:39:29+00:00"
             }
         ]
     }
