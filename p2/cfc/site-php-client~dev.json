@@ -48,7 +48,7 @@
                     "source": "https://github.com/cfc-to/site-php-client/tree/chore/block_text",
                     "issues": "https://github.com/cfc-to/site-php-client/issues"
                 },
-                "published-time": "2026-12-17T11:38:03+00:00"
+                "published-time": "2026-12-18T09:02:10+00:00"
             },
             {
                 "name": "cfc/site-php-client",
@@ -97,7 +97,7 @@
                     "source": "https://github.com/cfc-to/site-php-client/tree/chore/change_faq",
                     "issues": "https://github.com/cfc-to/site-php-client/issues"
                 },
-                "published-time": "2026-12-17T11:38:03+00:00"
+                "published-time": "2026-12-18T09:02:10+00:00"
             },
             {
                 "name": "cfc/site-php-client",
@@ -146,7 +146,7 @@
                     "source": "https://github.com/cfc-to/site-php-client/tree/feat/add_children_page",
                     "issues": "https://github.com/cfc-to/site-php-client/issues"
                 },
-                "published-time": "2026-12-17T11:38:03+00:00"
+                "published-time": "2026-12-18T09:02:10+00:00"
             },
             {
                 "name": "cfc/site-php-client",
@@ -195,7 +195,7 @@
                     "source": "https://github.com/cfc-to/site-php-client/tree/feat/add_created_articles",
                     "issues": "https://github.com/cfc-to/site-php-client/issues"
                 },
-                "published-time": "2026-12-17T11:38:03+00:00"
+                "published-time": "2026-12-18T09:02:10+00:00"
             },
             {
                 "name": "cfc/site-php-client",
@@ -244,7 +244,7 @@
                     "source": "https://github.com/cfc-to/site-php-client/tree/feat/add_document",
                     "issues": "https://github.com/cfc-to/site-php-client/issues"
                 },
-                "published-time": "2026-12-17T11:38:03+00:00"
+                "published-time": "2026-12-18T09:02:10+00:00"
             },
             {
                 "name": "cfc/site-php-client",
@@ -293,7 +293,7 @@
                     "source": "https://github.com/cfc-to/site-php-client/tree/feat/add_faq",
                     "issues": "https://github.com/cfc-to/site-php-client/issues"
                 },
-                "published-time": "2026-12-17T11:38:03+00:00"
+                "published-time": "2026-12-18T09:02:10+00:00"
             },
             {
                 "name": "cfc/site-php-client",
@@ -342,7 +342,7 @@
                     "source": "https://github.com/cfc-to/site-php-client/tree/feat/add_format_uri",
                     "issues": "https://github.com/cfc-to/site-php-client/issues"
                 },
-                "published-time": "2026-12-17T11:38:03+00:00"
+                "published-time": "2026-12-18T09:02:10+00:00"
             },
             {
                 "name": "cfc/site-php-client",
@@ -391,7 +391,7 @@
                     "source": "https://github.com/cfc-to/site-php-client/tree/feat/add_ressources",
                     "issues": "https://github.com/cfc-to/site-php-client/issues"
                 },
-                "published-time": "2026-12-17T11:38:03+00:00"
+                "published-time": "2026-12-18T09:02:10+00:00"
             },
             {
                 "name": "cfc/site-php-client",
@@ -440,7 +440,7 @@
                     "source": "https://github.com/cfc-to/site-php-client/tree/feat/first_generated",
                     "issues": "https://github.com/cfc-to/site-php-client/issues"
                 },
-                "published-time": "2026-12-17T11:38:03+00:00"
+                "published-time": "2026-12-18T09:02:10+00:00"
             },
             {
                 "name": "cfc/site-php-client",
@@ -489,7 +489,7 @@
                     "source": "https://github.com/cfc-to/site-php-client/tree/fix/add_children_page",
                     "issues": "https://github.com/cfc-to/site-php-client/issues"
                 },
-                "published-time": "2026-12-17T11:38:03+00:00"
+                "published-time": "2026-12-18T09:02:10+00:00"
             },
             {
                 "name": "cfc/site-php-client",
@@ -538,7 +538,56 @@
                     "source": "https://github.com/cfc-to/site-php-client/tree/fix/composer",
                     "issues": "https://github.com/cfc-to/site-php-client/issues"
                 },
-                "published-time": "2026-12-17T11:38:03+00:00"
+                "published-time": "2026-12-18T09:02:10+00:00"
+            },
+            {
+                "name": "cfc/site-php-client",
+                "version": "dev-fix/jane-runtime-8-compat",
+                "version_normalized": "dev-fix/jane-runtime-8-compat",
+                "source": {
+                    "type": "git",
+                    "url": "git@github.com:cfc-to/site-php-client.git",
+                    "reference": "39ab67d74eac2fa35ec14f5854eeb9887b525b48"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/cfc-to/site-php-client/zipball/39ab67d74eac2fa35ec14f5854eeb9887b525b48",
+                    "reference": "39ab67d74eac2fa35ec14f5854eeb9887b525b48",
+                    "shasum": ""
+                },
+                "require": {
+                    "jane-php/open-api-runtime": "^7.6 || ^8.1.3",
+                    "nyholm/psr7": "^1.8",
+                    "php": ">=8.2"
+                },
+                "require-dev": {
+                    "friendsofphp/php-cs-fixer": "^3.40",
+                    "jane-php/open-api-3": "^7.6",
+                    "rector/rector": "^1.0",
+                    "symfony/http-client": "5.4 || ^6.0",
+                    "symfony/phpunit-bridge": "5.4 || ^6.0"
+                },
+                "time": "2026-12-18T09:00:00+00:00",
+                "type": "library",
+                "autoload": {
+                    "psr-4": {
+                        "Cfc\\Site\\Api\\": "generated/",
+                        "Cfc\\Site\\": "src/"
+                    }
+                },
+                "autoload-dev": {
+                    "psr-4": {
+                        "Cfc\\Site\\Tests\\": "tests/"
+                    }
+                },
+                "license": [
+                    "MIT"
+                ],
+                "support": {
+                    "source": "https://github.com/cfc-to/site-php-client/tree/fix/jane-runtime-8-compat",
+                    "issues": "https://github.com/cfc-to/site-php-client/issues"
+                },
+                "published-time": "2026-12-18T09:02:10+00:00"
             },
             {
                 "name": "cfc/site-php-client",
@@ -587,7 +636,7 @@
                     "source": "https://github.com/cfc-to/site-php-client/tree/fix/response_article",
                     "issues": "https://github.com/cfc-to/site-php-client/issues"
                 },
-                "published-time": "2026-12-17T11:38:03+00:00"
+                "published-time": "2026-12-18T09:02:10+00:00"
             },
             {
                 "name": "cfc/site-php-client",
@@ -636,7 +685,7 @@
                     "source": "https://github.com/cfc-to/site-php-client/tree/fix/ressource",
                     "issues": "https://github.com/cfc-to/site-php-client/issues"
                 },
-                "published-time": "2026-12-17T11:38:03+00:00"
+                "published-time": "2026-12-18T09:02:10+00:00"
             },
             {
                 "name": "cfc/site-php-client",
@@ -686,7 +735,7 @@
                     "source": "https://github.com/cfc-to/site-php-client/tree/main",
                     "issues": "https://github.com/cfc-to/site-php-client/issues"
                 },
-                "published-time": "2026-12-17T11:38:03+00:00"
+                "published-time": "2026-12-18T09:02:10+00:00"
             },
             {
                 "name": "cfc/site-php-client",
@@ -735,7 +784,7 @@
                     "source": "https://github.com/cfc-to/site-php-client/tree/renovate/configure",
                     "issues": "https://github.com/cfc-to/site-php-client/issues"
                 },
-                "published-time": "2026-12-17T11:38:03+00:00"
+                "published-time": "2026-12-18T09:02:10+00:00"
             }
         ]
     }
